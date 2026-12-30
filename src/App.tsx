@@ -12,43 +12,6 @@ function App() {
     <>
       <Helmet>
         <title>Damian Laterza | Frontend Developer</title>
-        <meta
-          name="description"
-          content="Portfolio de Damian Laterza, desarrollador frontend especializado en crear experiencias web modernas y performantes."
-        />
-        {/* Open Graph / Facebook */}
-        <meta property="og:type" content="website" />
-        <meta
-          property="og:title"
-          content="Damian Laterza | Frontend Developer"
-        />
-        <meta
-          property="og:description"
-          content="Desarrollador frontend especializado en React, Next.js y experiencias web interactivas."
-        />
-        <meta
-          property="og:image"
-          content="https://portfolio-damian-laterza.vercel.app/og-image.png"
-        />
-        <meta
-          property="og:url"
-          content="https://portfolio-damian-laterza.vercel.app/"
-        />
-
-        {/* X (Ex Twitter) */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-          name="twitter:title"
-          content="Damian Laterza | Frontend Developer"
-        />
-        <meta
-          name="twitter:description"
-          content="Desarrollador frontend especializado en React, Next.js y experiencias web interactivas."
-        />
-        <meta
-          name="twitter:image"
-          content="https://portfolio-damian-laterza.vercel.app/og-image.png"
-        />
       </Helmet>
       <Header />
       <div className="relative w-full h-dvh">

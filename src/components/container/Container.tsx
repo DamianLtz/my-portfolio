@@ -4,7 +4,7 @@ import {
   type ComponentPropsWithoutRef,
   type ReactNode,
 } from "react";
-import { cn } from "../../utils/cn";
+import { cn } from "@/lib/utils";
 
 type ContainerProps<T extends ElementType = "div"> = {
   as?: T;

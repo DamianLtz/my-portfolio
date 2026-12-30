@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Mail, Github, Download, ArrowRight, Check } from "lucide-react";
 import Container from "../container/Container";
 import SpotlightCard from "../SpotlightCard";
@@ -35,11 +35,17 @@ const contactLinks = [
 
 export default function Contactme() {
   const [copied, setCopied] = useState(false);
+  const timeoutRef = useRef<ReturnType<typeof setTimeout>>(undefined);
 
-  const handleCopy = () => {
-    navigator.clipboard.writeText(EMAIL);
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+    } catch {
+      return;
+    }
+    clearTimeout(timeoutRef.current);
     setCopied(true);
-    setTimeout(() => setCopied(false), 2500);
+    timeoutRef.current = setTimeout(() => setCopied(false), 2500);
   };
 
   return (
