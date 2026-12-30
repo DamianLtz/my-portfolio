@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import type { Project } from "@/types/types";
 import SpotlightCard from "../SpotlightCard";
@@ -12,22 +12,19 @@ export default function Card({
   technologies,
   href,
   inProgress,
+  caseStudy,
 }: Project) {
   const inner = (
     <SpotlightCard className="bg-spectrum-blue-1000/50 border-gray-800 transition-all duration-300 group-hover:border-gray-700 h-full backdrop-blur-sm">
-      <div className="flex flex-col gap-6 text-start">
+      <div className="flex h-full flex-col gap-6 text-start">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="rounded-full bg-gray-800/50 px-3 py-1 outline outline-gray-700/50">
-              <span className="text-xs text-gray-400 font-medium">{date}</span>
+            <div className="flex items-center rounded-full bg-gray-800/50 px-3 py-1 text-xs font-medium leading-none text-gray-400 outline outline-gray-700/50">
+              <span className="py-0.5">{date}</span>
             </div>
             {inProgress && (
-              <div className="rounded-full bg-violet-950/60 px-3 py-1 outline outline-violet-800/40">
-                <div className="flex items-center gap-2">
-                  <span className="text-xs text-violet-400 font-medium">
-                    En curso
-                  </span>
-                </div>
+              <div className="flex items-center rounded-full bg-violet-950/60 px-3 py-1 text-xs font-medium leading-none text-violet-400 outline outline-violet-800/40">
+                <span className="py-0.5">En curso</span>
               </div>
             )}
           </div>
@@ -50,6 +47,13 @@ export default function Card({
             <Badge key={`${tech}-${i}`} text={tech} />
           ))}
         </div>
+
+        {caseStudy && (
+          <p className="mt-auto flex items-center gap-2 pt-2 text-sm font-medium text-gray-400 transition-colors duration-300 group-hover:text-spectrum-blue-400">
+            Cómo lo construí
+            <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+          </p>
+        )}
       </div>
     </SpotlightCard>
   );

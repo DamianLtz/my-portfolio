@@ -14,29 +14,38 @@ export default function Aboutme() {
       </div>
       <div className="grid grid-cols-12 gap-4 lg:gap-8 my-6">
         <div className="col-span-12 lg:col-span-6 space-y-8 text-gray-400">
-          <h3 className="text-4xl font-bold">Más que frontend</h3>
+          <h3 className="text-4xl font-bold">Más que código</h3>
           <p className="text-inherit max-w-[64ch]">
-            Un perfil fullstack con foco en interfaces de datos, herramientas
-            internas y sistemas en producción.
+            Desarrollo software{" "}
+            <strong className="text-white">desde 2021</strong>, entre proyectos
+            freelance y sistemas para el sector público:{" "}
+            <strong className="text-white">
+              backoffices, dashboards y herramientas de gestión
+            </strong>{" "}
+            que equipos reales usan a diario.
           </p>
           <p className="text-inherit max-w-[64ch]">
-            Soy developer con foco en{" "}
-            <strong className="text-white">aplicaciones web complejas</strong>:
-            backoffices, dashboards de datos y herramientas de gestión que
-            equipos reales usan a diario.
+            Me involucro{" "}
+            <strong className="text-white">
+              del primer requerimiento a producción
+            </strong>
+            : me reúno con el sponsor para entender qué necesita, propongo y
+            negocio el alcance, diseño la arquitectura, desarrollo front, back y
+            base de datos, y hago el deploy.
           </p>
           <p className="text-inherit max-w-[64ch]">
-            Me especializo en el stack{" "}
-            <strong className="text-white">React / Next.js + TypeScript</strong>{" "}
-            con integraciones fullstack via Prisma y Supabase. También tengo
-            experiencia modernizando sistemas{" "}
-            <strong className="text-white">PHP legacy</strong> agregándoles un
-            frontend sólido con React + Inertia.js.
+            Mi base es{" "}
+            <strong className="text-white">TypeScript en todo el stack</strong>:{" "}
+            <strong className="text-white">React</strong> en el frontend y{" "}
+            <strong className="text-white">NestJS</strong> en el backend.
+            También tengo experiencia con Laravel y PHP, y modernizo{" "}
+            <strong className="text-white">sistemas legacy</strong> sin frenar
+            la operación.
           </p>
           <p className="text-inherit max-w-[64ch]">
-            Trabajo bien con equipos de diseño y product, entiendo el negocio y
-            me adapto rápido. El código que entrego es mantenible, escalable y
-            hecho para durar.
+            Uso IA (Claude, Codex y otras) para acelerar la ejecución, no para
+            reemplazar el criterio: la arquitectura, las prioridades y las
+            decisiones con el negocio las tomo yo.
           </p>
         </div>
         <div className="col-span-12 lg:col-span-6">

@@ -16,7 +16,7 @@ export default function Hero() {
 
             <div className="flex flex-col gap-2 md:gap-4">
               <p className="instrument-sans text-4xl sm:text-6xl lg:text-[5.5rem] tracking-[12px] md:tracking-[20px] font-extralight text-white/90">
-                Frontend
+                Fullstack
               </p>
               <p className="instrument-sans text-4xl sm:text-6xl lg:text-[5.5rem] tracking-[12px] md:tracking-[20px] font-extralight md:self-end text-end text-white md:pr-10 lg:pr-20">
                 Developer

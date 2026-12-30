@@ -11,7 +11,7 @@ function App() {
   return (
     <>
       <Helmet>
-        <title>Damian Laterza | Frontend Developer</title>
+        <title>Damian Laterza | Fullstack Developer</title>
       </Helmet>
       <Header />
       <div className="relative w-full h-dvh">
