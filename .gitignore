@@ -16,6 +16,9 @@ dist-ssr
 CLAUDE.md
 skills-lock.json
 
+# Material local que no va al repo (fuente del CV, etc.). Ver backup/README.md
+/backup/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
